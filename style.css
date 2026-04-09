@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Paytone+One&display=swap');
+body{
+    font-family:"Montserrat";
+    padding:0;
+    margin:0;
+    background-color: #D24545;
+}
+
+header{
+    width: 100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 467px;
+    background-color:#330E0B;
+}
+
+nav{
+    background-color:#100101; 
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+a{
+    text-decoration: none;
+}
+nav a{
+    color: #D24545;
+    font-size: 20px;
+
+}
+.name6{
+    color: #330E0B;
+    font-size: 36px;
+    text-align: center;
+    margin-top:15px ;
+}
+.name7{
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+    width: 221px;
+    height: 45px;
+    background-color: #330E0B;
+    color: #D24545;
+    padding-top: 12px;
+    font-size: 24px;
+
+}
+.name8{
+    font-size: 48px;
+    color: #330E0B;
+    text-align: center;
+    margin-top: 100px;
+}
+.name9{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+
+}
+.name10{
+    font-size: 48px;
+    color: #330E0B;
+    text-align: center;
+    margin-top: 100px;
+}
+.name11{
+    display: flex;
+    justify-content: center;
+    gap: 50px; 
+}
+.zona{
+    font-size: 32px;
+}
+.tre{
+    font-size: 22px;
+}
+.pronas{
+    display: flex;
+    justify-content: space-evenly;
+}
+.nasiklubi{
+    font-size: 48px;
+    color: #330E0B;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.adresa{
+    font-size: 30px;
+    color: #330E0B;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.misto{
+    font-size: 20px;
+    text-align: center;
+}
+
+.Doot{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+    background-color:#330E0B;
+    color: black;
+} 
+.about{
+    text-align: center;
+    font-size: 36px;
+}
+
+.welcome{
+    margin-left: 100px;
+}
